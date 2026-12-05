@@ -1,0 +1,1 @@
+I want to start looking at star schema data modeling and learn more about it. I have this repo here to begin the project. My goal is to use duckdb and dbt for the data. I'd like to add skills eventually for you to pull data from places like the housewives wikia, find transcripts of the episodes across multiple franchises, look at viewer sentiments across places like reddit.
